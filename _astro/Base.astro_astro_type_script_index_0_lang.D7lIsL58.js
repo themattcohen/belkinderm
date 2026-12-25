@@ -1,0 +1,1 @@
+import{s as o}from"./analytics.BgMRDoCw.js";import{a}from"./attribution.3r8Om59J.js";a();o();const e=document.querySelector("[data-menu]");document.addEventListener("keydown",t=>{t.key==="Escape"&&e?.open&&(e.open=!1,e.querySelector("summary")?.focus())});document.addEventListener("click",t=>{if(!e?.open)return;const n=t.target;(!e.contains(n)||n.closest("a"))&&(e.open=!1)});
